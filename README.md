@@ -3,6 +3,7 @@
 ## 项目简介
 
 这是一个简单的Flask Web应用示例，包含两个路由：
+
 - `GET /` - 返回 "Hello, World!"
 - `GET /hello/<name>` - 返回个性化的问候语
 
@@ -13,6 +14,7 @@
 ### 1. 安装 Python 3.8+
 
 确保你的系统已安装Python 3.8或更高版本：
+
 ```bash
 python --version
 ```
@@ -62,6 +64,7 @@ uv run pyinstaller --onefile --hidden-import=copyreg app.py
 ```
 
 **参数说明：**
+
 - `--onefile`: 将所有文件打包成单个可执行文件
 - `--hidden-import=copyreg`: 指定隐藏导入的模块（Flask需要）
 
@@ -81,15 +84,15 @@ uv run pyinstaller \
 
 **所有参数说明：**
 
-| 参数 | 说明 | 示例 |
-|------|------|------|
-| `--onefile` | 打包为单个可执行文件 | - |
-| `--windowed` | Windows下隐藏控制台窗口（GUI应用） | - |
-| `--icon` | 设置应用图标 | `--icon=icon.ico` |
-| `--name` | 指定可执行文件名称 | `--name="MyApp"` |
-| `--add-data` | 添加额外文件（格式：源;目标） | `--add-data="templates;templates"` |
-| `--hidden-import` | 指定隐藏导入模块 | `--hidden-import=copyreg` |
-| `--noconsole` | 隐藏控制台（与--windowed相同） | - |
+| 参数              | 说明                               | 示例                               |
+| ----------------- | ---------------------------------- | ---------------------------------- |
+| `--onefile`       | 打包为单个可执行文件               | -                                  |
+| `--windowed`      | Windows下隐藏控制台窗口（GUI应用） | -                                  |
+| `--icon`          | 设置应用图标                       | `--icon=icon.ico`                  |
+| `--name`          | 指定可执行文件名称                 | `--name="MyApp"`                   |
+| `--add-data`      | 添加额外文件（格式：源;目标）      | `--add-data="templates;templates"` |
+| `--hidden-import` | 指定隐藏导入模块                   | `--hidden-import=copyreg`          |
+| `--noconsole`     | 隐藏控制台（与--windowed相同）     | -                                  |
 
 ### 使用 spec 文件打包
 
@@ -127,20 +130,22 @@ uv run pyinstaller app.spec
 **现象：** 双击exe文件没有反应或报错
 
 **解决方案：**
+
 ```bash
 # 在命令行中运行，查看错误信息
 ./dist/app.exe
 ```
 
 常见原因：
+
 - 缺少依赖库
 - 文件路径问题
 - 隐藏导入模块缺失
 
 ### 问题2：Flask应用无法找到静态文件
 
-**解决方案：**
-在打包时添加静态文件路径：
+**解决方案：** 在打包时添加静态文件路径：
+
 ```bash
 uv run pyinstaller \
     --onefile \
@@ -155,6 +160,7 @@ uv run pyinstaller \
 **说明：** 单文件模式首次运行需要解压缩，属正常现象。
 
 **解决方案：**
+
 - 使用 `--onedir`（文件夹模式）代替 `--onefile`
 - 或使用 SSD 硬盘提升 IO 性能
 
@@ -163,6 +169,7 @@ uv run pyinstaller \
 **现象：** `[Errno 10048] Only one usage of each socket address`
 
 **解决方案：**
+
 1. 关闭占用端口的程序：
    ```bash
    netstat -ano | findstr :5000
@@ -175,6 +182,7 @@ uv run pyinstaller \
 **现象：** ModuleNotFoundError: No module named 'copyreg'
 
 **解决方案：**
+
 ```bash
 uv run pyinstaller --hidden-import=copyreg app.py
 ```
@@ -196,6 +204,7 @@ Flask Hello World/
 ## 性能优化建议
 
 ### 1. 减小文件体积
+
 ```bash
 # 排除不必要的模块
 uv run pyinstaller \
@@ -207,10 +216,12 @@ uv run pyinstaller \
 ```
 
 ### 2. 提升启动速度
+
 - 使用 `--onedir` 模式代替 `--onefile`
 - 避免在代码中动态导入大量模块
 
 ### 3. 调试模式
+
 ```bash
 # 开发时保持调试模式开启
 uv run pyinstaller --debug=all app.py
