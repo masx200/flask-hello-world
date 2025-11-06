@@ -1,0 +1,8 @@
+{"level":30,"time":1762394710252,"pid":15020,"hostname":"WIN-3MJ88EJVRIG","msg":"config>{\"host\":\"192.168.31.193\",\"user\":\"root\",\"password\":\"******\",\"database\":\"cg_manage\",\"port\":3306}"}
+{"level":30,"time":1762394710253,"pid":6520,"hostname":"WIN-3MJ88EJVRIG","msg":"config>{\"host\":\"192.168.31.193\",\"user\":\"root\",\"password\":\"******\",\"database\":\"cg_manage\",\"port\":3306}"}
+{"level":30,"time":1762394710253,"pid":15020,"hostname":"WIN-3MJ88EJVRIG","msg":"MySQL MCP server running on stdio"}
+{"level":30,"time":1762394710253,"pid":6520,"hostname":"WIN-3MJ88EJVRIG","msg":"MySQL MCP server running on stdio"}
+{"level":30,"time":1762395692558,"pid":14560,"hostname":"WIN-3MJ88EJVRIG","msg":"config>{\"host\":\"192.168.31.193\",\"user\":\"root\",\"password\":\"******\",\"database\":\"cg_manage\",\"port\":3306}"}
+{"level":30,"time":1762395692559,"pid":14560,"hostname":"WIN-3MJ88EJVRIG","msg":"MySQL MCP server running on stdio"}
+{"level":30,"time":1762395693293,"pid":28228,"hostname":"WIN-3MJ88EJVRIG","msg":"config>{\"host\":\"192.168.31.193\",\"user\":\"root\",\"password\":\"******\",\"database\":\"cg_manage\",\"port\":3306}"}
+{"level":30,"time":1762395693294,"pid":28228,"hostname":"WIN-3MJ88EJVRIG","msg":"MySQL MCP server running on stdio"}
